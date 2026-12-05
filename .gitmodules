@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "eventsurvey"]
+	path = eventsurvey
+	url = https://github.com/yhoriuchi/eventsurvey
 [submodule "jpmap"]
 	path = jpmap
 	url = https://github.com/yhoriuchi/jpmap
